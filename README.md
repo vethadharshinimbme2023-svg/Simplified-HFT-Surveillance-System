@@ -1,2 +1,4 @@
 # Simplified-HFT-Surveillance-System
-This project is a real-time surveillance dashboard built using Streamlit, designed to monitor High-Frequency Trading (HFT) activities and detect suspicious patterns in financial markets.  The system simulates live stock market data such as price movements and trading volume. 
+The system simulates real-time stock price movements and trading volumes, creating a dynamic market environment. Using intelligent threshold-based logic, it identifies unusual patterns such as sudden price spikes and abnormal trading surges — key indicators of potential market manipulation or fraud.
+
+To enhance demonstration and usability, a smart fake alert mechanism is integrated, allowing users to visualize how real-world trading surveillance systems respond to anomalies. 
